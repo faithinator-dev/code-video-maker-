@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11110f">
+    <title>FRAME — Product ad studio</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar">
+        <a class="brand-lockup" href="#overview" aria-label="Frame home">
+          <span class="brand-mark">F</span>
+          <span class="brand-name">FRAME<span class="brand-dot">.</span><small>PRODUCT AD STUDIO</small></span>
+        </a>
+        <div class="workspace-label">WORKSPACE</div>
+        <nav class="main-nav" aria-label="Main navigation">
+          <button class="nav-link active" data-view="overview"><span class="nav-icon">◫</span>Overview</button>
+          <button class="nav-link" data-view="brief"><span class="nav-icon">▤</span>Product brief<span class="nav-status"></span></button>
+          <button class="nav-link" data-view="storyboard"><span class="nav-icon">▦</span>Storyboard</button>
+          <button class="nav-link" data-view="assets"><span class="nav-icon">▧</span>Asset library</button>
+          <button class="nav-link" data-view="preview"><span class="nav-icon">▷</span>Ad preview</button>
+          <button class="nav-link" data-view="quality"><span class="nav-icon">✓</span>Quality check</button>
+        </nav>
+        <div class="sidebar-bottom">
+          <div class="workflow-card">
+            <span class="workflow-spark">✳</span>
+            <p>Your creative rule</p>
+            <span>Gemini directs.<br>ChatGPT builds.<br>You approve.</span>
+          </div>
+          <div class="user-chip"><span class="avatar">D</span><span>Director<small>Project owner</small></span><span class="more">•••</span></div>
+        </div>
+      </aside>
+
+      <main class="main-area">
+        <header class="topbar">
+          <div class="breadcrumb"><span>Workspace</span><b>/</b><strong>Product ad workflow</strong></div>
+          <div class="topbar-actions"><span class="save-state"><i></i> Saved locally</span><button class="button button-quiet" id="exportBrief">↧ <span>Export brief</span></button></div>
+        </header>
+
+        <section class="view active" id="view-overview">
+          <div class="welcome-row">
+            <div><div class="eyebrow"><span class="eyebrow-line"></span>YOUR CREATIVE WORKFLOW</div><h1>Make the product<br><em>impossible to ignore.</em></h1><p class="lead">One clear brief. A director-approved storyboard. A polished 15-second ad.</p></div>
+            <div class="hero-stamp"><span>BUILT ONCE</span><b>✳</b><span>REUSE OFTEN</span></div>
+          </div>
+          <div class="journey-card">
+            <div class="journey-head"><div><span class="section-kicker">THE PROCESS</span><h2>From product photo to product story.</h2></div><span class="duration-pill">9:16 <i>·</i> 15 SEC</span></div>
+            <div class="journey-steps">
+              <button class="journey-step" data-view="brief"><span class="step-number">01</span><span class="step-icon">▤</span><strong>Set the brief</strong><small>Product + brand rules</small><span class="step-arrow">↗</span></button>
+              <button class="journey-step" data-view="storyboard"><span class="step-number">02</span><span class="step-icon">✳</span><strong>Direct the story</strong><small>Gemini plans each frame</small><span class="step-arrow">↗</span></button>
+              <button class="journey-step" data-view="assets"><span class="step-number">03</span><span class="step-icon">▧</span><strong>Gather the assets</strong><small>Clean product imagery</small><span class="step-arrow">↗</span></button>
+              <button class="journey-step" data-view="preview"><span class="step-number">04</span><span class="step-icon">▷</span><strong>Build the ad</strong><small>Animate, play, refine</small><span class="step-arrow">↗</span></button>
+            </div>
+          </div>
+          <div class="overview-grid">
+            <article class="panel project-panel">
+              <div class="panel-heading"><div><span class="section-kicker">CURRENT PROJECT</span><h2 id="overviewProduct">Your product, in the spotlight.</h2></div><span class="live-dot">IN PROGRESS</span></div>
+              <p class="muted" id="overviewDescription">Add a product name and a few key details to give your creative direction a strong foundation.</p>
+              <div class="project-meta"><span><small>FORMAT</small>Vertical film</span><span><small>RUNTIME</small>15 seconds</span><span><small>LOOK</small>Luxury / cinematic</span></div>
+              <button class="text-action" data-view="brief">Edit product brief <span>→</span></button>
+            </article>
+            <article class="panel checklist-panel">
+              <div class="panel-heading"><div><span class="section-kicker">YOUR APPROVAL GATE</span><h2>Director's checklist</h2></div><span class="check-count" id="checkCount">0/4</span></div>
+              <p class="muted">Nothing moves forward until you say it is ready.</p>
+              <div class="mini-checks">
+                <label><input type="checkbox" class="quality-box"><span class="fake-check"></span>Storyboard feels right</label>
+                <label><input type="checkbox" class="quality-box"><span class="fake-check"></span>Product stays accurate</label>
+                <label><input type="checkbox" class="quality-box"><span class="fake-check"></span>Copy is approved</label>
+                <label><input type="checkbox" class="quality-box"><span class="fake-check"></span>Final frames are clean</label>
+              </div>
+              <button class="text-action" data-view="quality">Review all checks <span>→</span></button>
+            </article>
+          </div>
+          <div class="quote-strip"><span>“</span><p>No guessing. No unnecessary complexity. Just a repeatable creative system.</p><small>THE FRAME METHOD</small></div>
+        </section>
+
+        <section class="view" id="view-brief">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>STEP 01 · THE FOUNDATION</div><h1>Start with the <em>real thing.</em></h1><p class="lead">Give your creative team a clear source of truth. Your brief saves in this browser.</p></div><button class="button button-gold" id="saveBrief">Save product brief <span>→</span></button></div>
+          <div class="form-layout">
+            <div class="panel form-panel">
+              <div class="form-section-title"><span>01</span><div><h2>Product details</h2><p>Be specific. The best ad starts with the honest details.</p></div></div>
+              <div class="form-grid">
+                <label class="field full">Product name<input id="productName" placeholder="e.g. No. 04 Automatic Watch"></label>
+                <label class="field full">What is it?<textarea id="productWhat" rows="2" placeholder="Describe the product in one or two clear sentences."></textarea></label>
+                <label class="field">Price<input id="productPrice" placeholder="e.g. $240"></label>
+                <label class="field">Target buyer<input id="productBuyer" placeholder="Who is this made for?"></label>
+                <label class="field full">Main benefits <span class="field-hint">Add up to three reasons to care</span></label>
+                <label class="field benefit-field"><span class="benefit-num">01</span><input id="benefit1" placeholder="Benefit one"></label>
+                <label class="field benefit-field"><span class="benefit-num">02</span><input id="benefit2" placeholder="Benefit two"></label>
+                <label class="field benefit-field"><span class="benefit-num">03</span><input id="benefit3" placeholder="Benefit three"></label>
+                <label class="field">Words to use<input id="wordsUse" value="premium, precise, timeless"></label>
+                <label class="field">Words to avoid<input id="wordsAvoid" value="cheap, best ever, guaranteed"></label>
+              </div>
+              <div class="form-divider"></div>
+              <div class="form-section-title"><span>02</span><div><h2>Brand direction</h2><p>Keep the visual world consistent across every product.</p></div></div>
+              <div class="brand-swatches"><span><i class="swatch swatch-black"></i><b>Obsidian</b><small>#050505</small></span><span><i class="swatch swatch-gold"></i><b>Champagne gold</b><small>#D4AF37</small></span><span><i class="swatch swatch-white"></i><b>Pure white</b><small>#FFFFFF</small></span></div>
+              <div class="brand-facts"><span><small>TYPE</small>Condensed headlines · clean sans-serif</span><span><small>MOOD</small>Luxury · dark · cinematic</span><span><small>CANVAS</small>9:16 · 1080 × 1920</span><span><small>DURATION</small>15 seconds</span></div>
+            </div>
+            <aside class="panel tip-panel"><span class="tip-icon">✳</span><span class="section-kicker">DIRECTOR'S NOTE</span><h3>Specific beats<br>superlative.</h3><p>“A hand-finished steel case” gives the creative team more to work with than “the best watch ever.”</p><button class="text-action" data-view="storyboard">Next: direct the story <span>→</span></button></aside>
+          </div>
+        </section>
+
+        <section class="view" id="view-storyboard">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>STEP 02 · CREATIVE DIRECTION</div><h1>Direct the <em>feeling.</em></h1><p class="lead">Five scenes. One intentional arc. Gemini proposes; you approve.</p></div><button class="button button-gold" id="copyGemini">Copy Gemini prompt <span>↗</span></button></div>
+          <div class="director-note"><span>✳</span><p><strong>Gemini = Creative Director</strong> Research, storyboard, image generation and visual quality.<br><strong>You = Director</strong> Approve or reject. The ad only moves forward when you decide.</p><span class="note-tag">NO AUTOPILOT</span></div>
+          <div class="scene-list">
+            <article class="scene-card"><span class="scene-index">01</span><div class="scene-time">00:00 <span>—</span> 00:03<small>3 SECONDS</small></div><div class="scene-copy"><h2>Make them lean in.</h2><p>Extreme close-up. Let the material, finish and light do the talking.</p><div class="scene-tags"><span>MACRO DETAIL</span><span>SLOW ROTATION</span><span>GOLD RIM LIGHT</span></div></div><div class="scene-visual scene-macro"><i></i><b>01</b></div></article>
+            <article class="scene-card"><span class="scene-index">02</span><div class="scene-time">00:03 <span>—</span> 00:06<small>3 SECONDS</small></div><div class="scene-copy"><h2>The full reveal.</h2><p>Show the entire product. Give the headline room to arrive.</p><div class="scene-tags"><span>HERO REVEAL</span><span>TEXT ENTERS</span><span>DEEP BLACK</span></div></div><div class="scene-visual scene-reveal"><i></i><b>02</b></div></article>
+            <article class="scene-card"><span class="scene-index">03</span><div class="scene-time">00:06 <span>—</span> 00:10<small>4 SECONDS</small></div><div class="scene-copy"><h2>Show what sets it apart.</h2><p>Layered details or clean callouts. Make every feature feel considered.</p><div class="scene-tags"><span>FEATURE DETAIL</span><span>PRECISE MOTION</span><span>SPARE COPY</span></div></div><div class="scene-visual scene-detail"><i></i><b>03</b></div></article>
+            <article class="scene-card"><span class="scene-index">04</span><div class="scene-time">00:10 <span>—</span> 00:13<small>3 SECONDS</small></div><div class="scene-copy"><h2>Put it in their world.</h2><p>A restrained lifestyle moment connects the product to its person.</p><div class="scene-tags"><span>LIFESTYLE ANGLE</span><span>BENEFIT LINE</span><span>SOFT FALL-OFF</span></div></div><div class="scene-visual scene-life"><i></i><b>04</b></div></article>
+            <article class="scene-card"><span class="scene-index">05</span><div class="scene-time">00:13 <span>—</span> 00:15<small>2 SECONDS</small></div><div class="scene-copy"><h2>Leave them with the icon.</h2><p>Final hero shot, brand mark and one clear call to action.</p><div class="scene-tags"><span>HERO FRAME</span><span>BRAND LOCKUP</span><span>CALL TO ACTION</span></div></div><div class="scene-visual scene-end"><i></i><b>05</b></div></article>
+          </div>
+          <div class="storyboard-edit panel"><div><span class="section-kicker">YOUR APPROVED STORYBOARD</span><h2>Paste Gemini's approved direction.</h2><p>This is the version that goes to the builder. Update it after you review and approve Gemini's timing, copy and visual direction.</p></div><textarea id="approvedStoryboard" rows="8"></textarea></div>
+          <div class="prompt-card"><div><span class="section-kicker">READY FOR GEMINI</span><h2>Your creative director prompt</h2><p>Copy the prompt, add your product photos in Gemini, then paste the approved storyboard here or in your project notes.</p></div><button class="button button-outline" id="copyGeminiBottom">Copy prompt ↗</button></div>
+        </section>
+
+        <section class="view" id="view-assets">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>STEP 03 · YOUR MATERIAL</div><h1>Keep the product <em>true.</em></h1><p class="lead">Upload clean reference photos. Generated assets should match the real product—exactly.</p></div></div>
+          <div class="asset-warning"><span>!</span><p><strong>Product fidelity is non-negotiable.</strong> Use real product photos as references. Don't accept altered proportions, invented marks or details that don't exist.</p></div>
+          <div class="asset-grid">
+            <label class="upload-tile" data-asset-tile="front"><input type="file" accept="image/*" data-asset="front"><span class="upload-preview"></span><span class="upload-icon">＋</span><strong>Product front</strong><small>Clear hero reference · PNG/JPG</small><span class="asset-file"></span></label>
+            <label class="upload-tile" data-asset-tile="side"><input type="file" accept="image/*" data-asset="side"><span class="upload-preview"></span><span class="upload-icon">＋</span><strong>Product side</strong><small>Profile and silhouette</small><span class="asset-file"></span></label>
+            <label class="upload-tile" data-asset-tile="detail"><input type="file" accept="image/*" data-asset="detail"><span class="upload-preview"></span><span class="upload-icon">＋</span><strong>Close-up detail</strong><small>Material, finish or feature</small><span class="asset-file"></span></label>
+            <label class="upload-tile logo-tile" data-asset-tile="logo"><input type="file" accept="image/*" data-asset="logo"><span class="upload-preview"></span><span class="upload-icon">＋</span><strong>Brand logo</strong><small>Transparent PNG preferred</small><span class="asset-file"></span></label>
+          </div>
+          <div class="asset-prompt panel"><div><span class="section-kicker">IMAGE GENERATION BRIEF</span><h2>Reference the real thing.</h2><p>Use this direction with your image model and the real product photo. Inspect every result before it enters the edit.</p></div><button class="button button-outline" id="copyImagePrompt">Copy image prompt ↗</button></div>
+        </section>
+
+        <section class="view" id="view-preview">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>STEP 04 · THE BUILD</div><h1>See it <em>come alive.</em></h1><p class="lead">A simple browser-based motion study. Add your front product photo to make it yours.</p></div><button class="button button-gold" id="copyBuilder">Copy builder prompt <span>↗</span></button></div>
+          <div class="preview-layout">
+            <div class="preview-stage"><div class="phone-frame"><div class="ad-canvas" id="adCanvas"><div class="ad-grain"></div><div class="ad-orbit"></div><div class="ad-copy"><span id="adEyebrow">THE ART OF DETAIL</span><strong id="adHeadline">MADE<br>TO LAST.</strong><small id="adSubhead">BUILT WITH INTENTION</small></div><div class="ad-product" id="adProduct"><span id="adProductPlaceholder">YOUR<br>PRODUCT</span><img id="adProductImage" alt="Uploaded product front" hidden></div><div class="ad-footer"><span id="adBrand">YOUR BRAND</span><i></i><span id="adSceneNum">01 / 05</span></div><div class="ad-cta">DISCOVER MORE <span>→</span></div></div></div><div class="preview-controls"><button class="play-button" id="playAd" aria-label="Play preview">▶</button><button class="restart-button" id="restartAd">↺ Restart</button><span class="preview-time" id="previewTime">00:00 <i>/</i> 00:15</span></div><div class="timeline"><div class="timeline-progress" id="timelineProgress"></div><i style="left:20%"></i><i style="left:40%"></i><i style="left:66.6%"></i><i style="left:86.6%"></i></div><div class="timeline-labels"><span>MACRO</span><span>REVEAL</span><span>DETAIL</span><span>LIFESTYLE</span><span>HERO</span></div></div>
+            <aside class="preview-aside"><div class="panel preview-info"><span class="section-kicker">PREVIEW SPECS</span><h2>Vertical by design.</h2><div class="spec-row"><span>Canvas</span><b>1080 × 1920</b></div><div class="spec-row"><span>Aspect</span><b>9:16</b></div><div class="spec-row"><span>Duration</span><b>15 seconds</b></div><div class="spec-row"><span>Format</span><b>HTML · CSS · JS</b></div><div class="subtle-line"></div><p>This is a motion preview, not an MP4 export. Use OBS or screen recording to capture playback; trim and finish in CapCut.</p></div><div class="panel build-card"><span class="build-number">01</span><h3>Ready for a real build?</h3><p>Copy your context and approved storyboard into ChatGPT for a complete single-file animation.</p><button class="text-action" id="copyBuilderBottom">Copy builder prompt <span>→</span></button></div></aside>
+          </div>
+          <div class="export-note"><span>↗</span><p><strong>For the final video:</strong> Full-screen the animation in Chrome, record with OBS Studio or Windows Game Bar, then trim and add audio in CapCut.</p><span class="later-tag">REMOTION LATER</span></div>
+        </section>
+
+        <section class="view" id="view-quality">
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>STEP 05 · DIRECTOR'S APPROVAL</div><h1>Nothing ships <em>by accident.</em></h1><p class="lead">Review every frame with a critical eye. Fix only what you reject; keep the approved direction intact.</p></div><button class="button button-quiet" id="resetChecks">Reset checks</button></div>
+          <div class="review-loop"><div class="loop-symbol">↻</div><div><span class="section-kicker">THE QUALITY LOOP</span><h2>Review → Give notes → Refine → Approve</h2><p>Share scene screenshots with Gemini for critique. Bring only your specific fixes back to the builder. Repeat until you approve.</p></div><span class="loop-count">02—03<br><small>ROUNDS</small></span></div>
+          <div class="quality-layout"><div class="panel quality-panel"><div class="panel-heading"><div><span class="section-kicker">FRAME-BY-FRAME APPROVAL</span><h2>Director's sign-off</h2></div><span class="check-count" id="qualityCount">0/6</span></div>
+            <div class="quality-list">
+              <label class="quality-item"><input type="checkbox" class="quality-box"><span class="fake-check"></span><span><b>Product centered and sharp?</b><small>Correct shape, logo and proportions in every scene.</small></span><i>01</i></label>
+              <label class="quality-item"><input type="checkbox" class="quality-box"><span class="fake-check"></span><span><b>Text clear of the product?</b><small>Headline never hides an important product detail.</small></span><i>02</i></label>
+              <label class="quality-item"><input type="checkbox" class="quality-box"><span class="fake-check"></span><span><b>Does the spacing feel premium?</b><small>Intentional negative space; nothing crowded.</small></span><i>03</i></label>
+              <label class="quality-item"><input type="checkbox" class="quality-box"><span class="fake-check"></span><span><b>Is every word readable and correct?</b><small>Spelling, contrast, timing and line length approved.</small></span><i>04</i></label>
+              <label class="quality-item"><input type="checkbox" class="quality-box"><span class="fake-check"></span><span><b>Does the motion feel intentional?</b><small>Nothing rushed, jittery or distracting.</small></span><i>05</i></label>
+              <label class="quality-item"><input type="checkbox" class="quality-box"><span class="fake-check"></span><span><b>Would you put your name on it?</b><small>Final gut check. You are the director.</small></span><i>06</i></label>
+            </div>
+            <div class="approval-footer"><span id="approvalMessage">Complete each check when you are satisfied.</span><button class="button button-gold" id="approveAd" disabled>Approve final ad <span>→</span></button></div>
+          </div>
+          <div class="review-prompt panel"><div><span class="section-kicker">GEMINI FRAME REVIEW</span><h2>Ask for focused feedback.</h2><p>Take screenshots of each scene and attach them to this prompt. Copy notes you agree with back to your builder.</p></div><button class="button button-outline" id="copyReviewPrompt">Copy review prompt ↗</button></div>
+        </section>
+        <footer class="footer"><span>FRAME <i>·</i> YOUR CREATIVE WORKFLOW</span><span>ONE SYSTEM. EVERY PRODUCT.</span></footer>
+      </main>
+      <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
