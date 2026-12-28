@@ -28,7 +28,7 @@
           <div class="workflow-card">
             <span class="workflow-spark">✳</span>
             <p>Your creative rule</p>
-            <span>Gemini directs.<br>ChatGPT builds.<br>You approve.</span>
+            <span>ChatGPT plans.<br>Gemini handles visuals.<br>ChatGPT builds.<br>You approve.</span>
           </div>
           <div class="user-chip"><span class="avatar">D</span><span>Director<small>Project owner</small></span><span class="more">•••</span></div>
         </div>
@@ -49,7 +49,7 @@
             <div class="journey-head"><div><span class="section-kicker">THE PROCESS</span><h2>From product photo to product story.</h2></div><span class="duration-pill">9:16 <i>·</i> 15 SEC</span></div>
             <div class="journey-steps">
               <button class="journey-step" data-view="brief"><span class="step-number">01</span><span class="step-icon">▤</span><strong>Set the brief</strong><small>Product + brand rules</small><span class="step-arrow">↗</span></button>
-              <button class="journey-step" data-view="storyboard"><span class="step-number">02</span><span class="step-icon">✳</span><strong>Direct the story</strong><small>Gemini plans each frame</small><span class="step-arrow">↗</span></button>
+              <button class="journey-step" data-view="storyboard"><span class="step-number">02</span><span class="step-icon">✳</span><strong>Plan the story</strong><small>ChatGPT maps each frame</small><span class="step-arrow">↗</span></button>
               <button class="journey-step" data-view="assets"><span class="step-number">03</span><span class="step-icon">▧</span><strong>Gather the assets</strong><small>Clean product imagery</small><span class="step-arrow">↗</span></button>
               <button class="journey-step" data-view="preview"><span class="step-number">04</span><span class="step-icon">▷</span><strong>Build the ad</strong><small>Animate, play, refine</small><span class="step-arrow">↗</span></button>
             </div>
@@ -103,8 +103,8 @@
         </section>
 
         <section class="view" id="view-storyboard">
-          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>STEP 02 · CREATIVE DIRECTION</div><h1>Direct the <em>feeling.</em></h1><p class="lead">Five scenes. One intentional arc. Gemini proposes; you approve.</p></div><button class="button button-gold" id="copyGemini">Copy Gemini prompt <span>↗</span></button></div>
-          <div class="director-note"><span>✳</span><p><strong>Gemini = Creative Director</strong> Research, storyboard, image generation and visual quality.<br><strong>You = Director</strong> Approve or reject. The ad only moves forward when you decide.</p><span class="note-tag">NO AUTOPILOT</span></div>
+          <div class="page-heading"><div><div class="eyebrow"><span class="eyebrow-line"></span>STEP 02 · CREATIVE PLAN</div><h1>Plan the <em>feeling.</em></h1><p class="lead">Five scenes. One intentional arc. ChatGPT drafts; you approve.</p></div><button class="button button-gold" id="copyPlanner">Copy ChatGPT planner prompt <span>↗</span></button></div>
+          <div class="director-note"><span>✳</span><p><strong>ChatGPT = Planner + Builder</strong> Draft the storyboard first, then build the approved animation.<br><strong>Gemini = Visual Studio</strong> Generate product imagery and critique frames.<br><strong>You = Director</strong> Approve each step. Nothing moves forward without your say.</p><span class="note-tag">YOU APPROVE</span></div>
           <div class="scene-list">
             <article class="scene-card"><span class="scene-index">01</span><div class="scene-time">00:00 <span>—</span> 00:03<small>3 SECONDS</small></div><div class="scene-copy"><h2>Make them lean in.</h2><p>Extreme close-up. Let the material, finish and light do the talking.</p><div class="scene-tags"><span>MACRO DETAIL</span><span>SLOW ROTATION</span><span>GOLD RIM LIGHT</span></div></div><div class="scene-visual scene-macro"><i></i><b>01</b></div></article>
             <article class="scene-card"><span class="scene-index">02</span><div class="scene-time">00:03 <span>—</span> 00:06<small>3 SECONDS</small></div><div class="scene-copy"><h2>The full reveal.</h2><p>Show the entire product. Give the headline room to arrive.</p><div class="scene-tags"><span>HERO REVEAL</span><span>TEXT ENTERS</span><span>DEEP BLACK</span></div></div><div class="scene-visual scene-reveal"><i></i><b>02</b></div></article>
@@ -112,8 +112,8 @@
             <article class="scene-card"><span class="scene-index">04</span><div class="scene-time">00:10 <span>—</span> 00:13<small>3 SECONDS</small></div><div class="scene-copy"><h2>Put it in their world.</h2><p>A restrained lifestyle moment connects the product to its person.</p><div class="scene-tags"><span>LIFESTYLE ANGLE</span><span>BENEFIT LINE</span><span>SOFT FALL-OFF</span></div></div><div class="scene-visual scene-life"><i></i><b>04</b></div></article>
             <article class="scene-card"><span class="scene-index">05</span><div class="scene-time">00:13 <span>—</span> 00:15<small>2 SECONDS</small></div><div class="scene-copy"><h2>Leave them with the icon.</h2><p>Final hero shot, brand mark and one clear call to action.</p><div class="scene-tags"><span>HERO FRAME</span><span>BRAND LOCKUP</span><span>CALL TO ACTION</span></div></div><div class="scene-visual scene-end"><i></i><b>05</b></div></article>
           </div>
-          <div class="storyboard-edit panel"><div><span class="section-kicker">YOUR APPROVED STORYBOARD</span><h2>Paste Gemini's approved direction.</h2><p>This is the version that goes to the builder. Update it after you review and approve Gemini's timing, copy and visual direction.</p></div><textarea id="approvedStoryboard" rows="8"></textarea></div>
-          <div class="prompt-card"><div><span class="section-kicker">READY FOR GEMINI</span><h2>Your creative director prompt</h2><p>Copy the prompt, add your product photos in Gemini, then paste the approved storyboard here or in your project notes.</p></div><button class="button button-outline" id="copyGeminiBottom">Copy prompt ↗</button></div>
+          <div class="storyboard-edit panel"><div><span class="section-kicker">YOUR APPROVED STORYBOARD</span><h2>Paste ChatGPT's plan.</h2><p>This is the version that goes to the builder. Review the timing, copy and visual direction, then make any changes before approval.</p></div><textarea id="approvedStoryboard" rows="8"></textarea></div>
+          <div class="prompt-card"><div><span class="section-kicker">READY FOR CHATGPT</span><h2>Your planner prompt</h2><p>Copy this prompt into ChatGPT with your product brief. Review the proposed storyboard, then paste your approved version above.</p></div><button class="button button-outline" id="copyPlannerBottom">Copy planner prompt ↗</button></div>
         </section>
 
         <section class="view" id="view-assets">

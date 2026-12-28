@@ -42,8 +42,8 @@ function briefText() {
   return `Product: ${value("productName")}\nWhat it is: ${value("productWhat")}\nPrice: ${value("productPrice")}\nTarget buyer: ${value("productBuyer")}\nMain benefit 1: ${value("benefit1")}\nMain benefit 2: ${value("benefit2")}\nMain benefit 3: ${value("benefit3")}\nWords to use: ${value("wordsUse")}\nWords to avoid: ${value("wordsAvoid")}`;
 }
 const brandText = "Colors: black #050505, gold #D4AF37, white #FFFFFF\nFont: bold condensed for headlines, clean sans for small text\nMood: luxury, dark, cinematic\nAspect ratio: 9:16, 1080x1920\nDuration: 15 seconds";
-function promptGemini() {
-  return `You are my creative director for a 15-second luxury product ad, 9:16.\n\nProduct:\n${briefText()}\n\nBrand:\n${brandText}\n\nGive me:\n1. A scene-by-scene storyboard with exact timing\n2. Headline text for each scene, maximum 3 words per scene\n3. Camera movement for each scene\n4. Lighting and background for each scene\n5. What can go wrong visually\n\nDo not write code yet. Be specific, no generic advice.`;
+function promptPlanner() {
+  return `You are my creative planner for a 15-second luxury product ad, 9:16.\n\nProduct:\n${briefText()}\n\nBrand:\n${brandText}\n\nCreate:\n1. A scene-by-scene storyboard with exact timing that totals 15 seconds\n2. Headline text for each scene, maximum 3 words per scene\n3. Camera movement for each scene\n4. Lighting and background for each scene\n5. What could go wrong visually and how to avoid it\n\nDo not write code or invent product claims, product details, or text that is not supported by the brief. Be specific; no generic advice. I will approve or revise the storyboard before it is built.`;
 }
 function promptBuilder() {
   return `You are my animation builder. Build a 15-second 9:16 product ad in ONE index.html file using HTML, CSS and JavaScript only. No external libraries.\n\nUse my context below. Do not invent new text.\n\n${briefText()}\n\n${brandText}\n\nApproved storyboard:\n${saved.approvedStoryboard}\n\nRequirements:\n- Canvas size 1080x1920, scaled to fit screen\n- Product image: 01-assets/product-front.png\n- Scene timing exactly as storyboard\n- Smooth ease-in-out movement, slow zoom, fade and slide text\n- Gold particles in background, subtle\n- Add Play and Restart button\n- Comment each scene in code\n\nGive me complete code, then tell me exactly where to save it and how to open it.`;
@@ -132,8 +132,8 @@ document.getElementById("exportBrief").addEventListener("click", () => {
   URL.revokeObjectURL(link.href);
   notify("Brief downloaded as Markdown.");
 });
-document.getElementById("copyGemini").addEventListener("click", () => copyText(promptGemini(), "Gemini prompt"));
-document.getElementById("copyGeminiBottom").addEventListener("click", () => copyText(promptGemini(), "Gemini prompt"));
+document.getElementById("copyPlanner").addEventListener("click", () => copyText(promptPlanner(), "ChatGPT planner prompt"));
+document.getElementById("copyPlannerBottom").addEventListener("click", () => copyText(promptPlanner(), "ChatGPT planner prompt"));
 const imagePrompt = "Generate this exact product on a pure black background, studio lighting, gold rim light, centered, no text, no hands, no extra objects. Keep shape and logo exactly the same. Generate front, side and close-up views.";
 document.getElementById("copyImagePrompt").addEventListener("click", () => copyText(imagePrompt, "Image generation prompt"));
 document.getElementById("copyBuilder").addEventListener("click", () => copyText(promptBuilder(), "Builder prompt"));

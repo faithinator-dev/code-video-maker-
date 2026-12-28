@@ -1,25 +1,35 @@
 # Prompts
 
-## Gemini · Creative direction
+## ChatGPT · Creative planning
 
-You are my creative director for a 15-second luxury product ad, 9:16.
+You are my creative planner for a 15-second luxury product ad, 9:16.
 
 Product: [paste product.md]
 
 Brand: [paste brand-guidelines.md]
 
-Give me:
+Create:
 1. A scene-by-scene storyboard with exact timing
 2. Headline text for each scene, maximum 3 words per scene
 3. Camera movement for each scene
 4. Lighting and background for each scene
-5. What can go wrong visually
+5. What could go wrong visually and how to avoid it
 
-Do not write code yet. Be specific, no generic advice.
+Do not write code or invent product claims, product details, or text that is not supported by the brief. Be specific; no generic advice. I will approve or revise the storyboard before it is built.
 
 ## Gemini · Product image generation
 
 Generate this exact product on pure black background, studio lighting, gold rim light, centered, no text, no hands, no extra objects. Keep shape and logo exactly the same. Generate front, side, closeup.
+
+## Gemini · Visual quality review
+
+Review these frames like a luxury ad director. Check:
+1. Is the product centered and sharp?
+2. Does text overlap the product?
+3. Is spacing premium or crowded?
+4. Is any text misspelled or unreadable?
+
+Give fixes as a numbered list I can paste to the builder.
 
 ## ChatGPT · Animation build
 
